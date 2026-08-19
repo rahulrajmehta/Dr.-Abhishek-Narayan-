@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Avinash Narayan Dental Clinic",
+  "description": "Premium, conversion-focused dental clinic website for Dr. Avinash Narayan, BDS, MDS, Ex Dental Surgeon AIIMS in Ranchi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
